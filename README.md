@@ -1,4 +1,4 @@
-# GoBlog — REST API Backend
+# GoBlog — REST API Backend B-02
 
 A production-grade blog REST API built with Go's standard library.
 
